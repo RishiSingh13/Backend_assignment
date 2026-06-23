@@ -1,0 +1,1 @@
+This is a simple product browser built with Node.js, Express and MongoDB. It handles around 200,000 products with category filtering and fast cursor-based pagination. Products are shown newest first, and the pagination works correctly even when new products are added while users are browsing.
